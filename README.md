@@ -10,38 +10,25 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-1. Open Autodesk Fusion 360 and create a new design file.
+STEP-1: Open Autodesk Fusion 360, create a new file and select the Sketch icon.
 
-2. Select the Create Sketch option and choose the required plane for sketching.
+STEP-2: Select Create Sketch and choose the required plane.
 
-3. Use sketching tools such as Line, Circle, Arc, Rectangle, and Polygon to draw the given sketch.
+STEP-3: Draw the given sketch using Line, Circle, Arc, Rectangle and Polygon tools.
 
-4. Use modifying tools such as Trim, Mirror, Move, and Cut to make the necessary changes to the sketch.
+STEP-4: Use Trim, Mirror, Move and Cut tools to modify the sketch and apply the required dimensions.
 
-5. Use the Inspect feature to measure and verify the dimensions of the sketch.
+STEP-5: Use the Inspect tool to verify measurements and click Finish Sketch.
 
-6. Click Finish Sketch to complete the 2D sketch.
+STEP-6: Select Extrude, choose the required profile, enter the extrusion value and press ENTER.
 
-7. Select the Extrude option and choose the required sketch profile to convert it into a 3D model.
+STEP-7: Switch to the Drawing workspace, select the ISO standard and insert the required drawing views.
 
-8. Enter the required extrusion value and press ENTER to complete the model.
+STEP-8: Save the completed 3D model and drawing sheet.
+<img width="1066" height="607" alt="WhatsApp Image 2026-11-30 at 4 12 34 PM (1)" src="https://github.com/user-attachments/assets/e5a9f265-401d-45f6-8bef-5444c6e93d7b" />
 
-9. Switch to the Drawing workspace and select the ISO standard.
+<img width="837" height="572" alt="image" src="https://github.com/user-attachments/assets/5f1b9eba-4994-4b85-a5b7-8891f5ad9170" />
 
-10. Insert the required drawing views and save the completed 3D model and drawing sheet.
-
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
